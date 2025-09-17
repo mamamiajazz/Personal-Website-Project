@@ -1,0 +1,29 @@
+h1 {
+    font-size: 60px;
+    text-align: center;
+}
+
+body {
+    background-color: rgb(247, 232, 205);
+    color:crimson;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif
+}
+
+img {
+    border: 4px solid crimson;
+}
+
+table {
+    border:crimson;
+}
+
+.hollow{
+    background-color: rgb(19, 19, 41);
+    color:aliceblue;
+    border-color: aliceblue;
+    text-align: center;
+}
+
+.silk{
+    color:crimson;
+}
