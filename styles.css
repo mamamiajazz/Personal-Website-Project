@@ -27,3 +27,9 @@ table {
 .silk{
     color:crimson;
 }
+
+.home{
+    text-align: left;
+    color:aliceblue;
+    outline-color: blueviolet;
+}
